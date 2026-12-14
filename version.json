@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "url": "https://antifrauds.id/download",
-  "setupSha256": "8f59e01acf0673bc0e7ce32b56c86a703c4aaf35b557af13dc0495bbc8babd41",
-  "setupSize": 82512728
+  "setupSha256": "3f9b42404c7533e96dcd07bf496ee6e5557417620fd8db55bb408a6193cb100b",
+  "setupSize": 82512422
 }
